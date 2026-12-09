@@ -38,7 +38,7 @@ Private engineering support, restricted inputs and isolated experiments. Their p
 | --- | --- |
 | [android_kernel_common_oneplus_sm8750](https://github.com/ZhanfgBuild/android_kernel_common_oneplus_sm8750) | [OnePlus13-kernel](https://github.com/Zhanfg/OnePlus13-kernel) |
 | JamesDSP / audio source-base work | [RootlessViPER4Android](https://github.com/Zhanfg/RootlessViPER4Android) |
-| KernelPatch / root source work | [PatchNest](https://github.com/Zhanfg/PatchNest) and [KernelPatch-Public](https://github.com/Zhanfg/KernelPatch-Public) |
+| Kernel and root-related source work | Maintained outside this index |
 | build/release and infrastructure support | projects under [Zhanfg](https://github.com/Zhanfg) |
 
 The organization may also contain standalone upstream/reference repositories with no corresponding product surface. Those should be read as sources or maintained forks, not as original ownership.
