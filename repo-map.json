@@ -375,14 +375,6 @@
       "status": "active",
       "protection_profile": "guarded"
     },
-    "ReSukiSU_Patches": {
-      "class": "upstream-fork",
-      "visibility": "public",
-      "default_branch": "main",
-      "archived": false,
-      "status": "active",
-      "protection_profile": "guarded"
-    },
     "rqlite": {
       "class": "upstream-fork",
       "visibility": "public",
